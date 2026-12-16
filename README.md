@@ -2,6 +2,7 @@
 
 * A first-person open-world adventure focused on exploration, quests, NPCs, boats, and combat.
 <img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/9fb5a592-9ba4-4894-b145-7ae4fc9c780e" />
+<img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/c2a377c0-71be-4553-8f47-ea9db4feda95" />
 
 * Help the townsfolk
 <img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/d6db3fee-cad8-48be-a46f-be983be3d73f" />
